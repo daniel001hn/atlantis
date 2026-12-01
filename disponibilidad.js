@@ -1,6 +1,6 @@
 /* Generado por scripts/actualizar-disponibilidad.mjs - no editar a mano. */
 window.DISPONIBILIDAD = {
-  "actualizado": "2026-12-01 03:01",
+  "actualizado": "2026-12-01 21:53",
   "unidades": {
     "1000767203641214772": [
       "2026-11-27",
@@ -65,6 +65,7 @@ window.DISPONIBILIDAD = {
     ],
     "1263182861774194266": [
       "2026-11-30",
+      "2026-12-01",
       "2026-12-04",
       "2026-12-05",
       "2026-12-06"
